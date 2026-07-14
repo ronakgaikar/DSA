@@ -283,10 +283,39 @@ void print18(int n)
    
 }
 
+void print19(int n)
+{
+    int initial_space = 0;
+    for(int i = 0; i<n; i++){
+        //star
+        for(int j= 0; j<n-i; j++){
+            cout<<"*";
+        }
+
+        //space
+        for(int j=0;j<initial_space;j++ ){
+            cout<<" ";
+        }
+
+        //star
+        for(int j= 0; j<n-i; j++){
+            cout<<"*";
+        }
+     initial_space += 2;
+    cout<<endl;
+    }
+    
+   
+
+
+    
+   
+}
+
 int main()
 {
     int n;
     cin >> n;
-    print18(n);
+    print19(n);
     return 0;
 }
